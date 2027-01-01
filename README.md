@@ -1,3 +1,14 @@
+> [!NOTE]
+> **Unofficial Archival Fork (Unmaintained)**
+>
+> This repository (`xKoldx/spinorama-2026`) is an **unofficial, unmaintained archival fork** of the upstream [spinorama-org/spinorama](https://github.com/spinorama-org/spinorama) project, created for preservation ahead of Spinorama's announced sunset.
+>
+> - **Not affiliated with or endorsed by Spinorama.org** or the upstream maintainers. For the official repository, offline native apps, and latest announcements, visit [spinorama-org/spinorama](https://github.com/spinorama-org/spinorama) and [spinorama.org](https://www.spinorama.org/).
+> - **Not actively maintained:** Issues, pull requests, and upstream updates are not tracked here.
+> - **No raw measurement data included:** As noted below, `datas/measurements` points to the private upstream `spinorama-org/spinorama-measurements` submodule and is not included in this fork.
+> - **Licensing & Attribution:** All original credits and licenses remain unchanged. Source code is licensed under [GNU GPL v3.0](./LICENSE), and any Spinorama measurement data remains subject to [CC BY-NC-SA 4.0](./LICENSE-DATA) (non-commercial, attribution, share-alike).
+
+---
 # Repository checkout
 
 This repository contains code, metadata, and EQ files. Product pictures live in
